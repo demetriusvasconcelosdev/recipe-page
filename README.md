@@ -22,4 +22,8 @@ Confira os quatro ingredientes do bolo de banana e acompanhe o preparo até a et
 **1. Receita de bolo de banana para seis porções**
 
 ![Receita de bolo de banana para seis porções](docs/fluxo/1.png)
+
+**2. Versão de impressão sem o botão de ação**
+
+![Versão de impressão sem o botão de ação](docs/fluxo/2.png)
 <!-- /fluxo -->
